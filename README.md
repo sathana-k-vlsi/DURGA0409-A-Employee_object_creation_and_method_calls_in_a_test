@@ -1,4 +1,4 @@
-## DURGA0409-A-Employee_object_creation_and_method_calls_in_a_test
+## Employee_object_creation_and_method_calls_in_a_test
 ## REG NUM : 212226370005
 ## NAME : SATHANA K
 ## EXPERIMENT –6 Design a SystemVerilog class Employee and demonstrate its usage through object creation and method calls in a testbench.
